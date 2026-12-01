@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffd1dc, #f7a1c4);
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px 30px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 30px #0002;
+    animation: muncul 0.8s ease;
+}
+
+.profile img {
+    width: 130px;
+    height: 130px;
+    max-width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #ffb6c9;
+    margin-bottom: 15px;
+}
+
+.profile h1 {
+    color: #e75480;
+    font-size: 28px;
+}
+
+.profile h2 {
+    color: #444;
+    margin: 10px;
+}
+
+.profile p {
+    color: #999;
+    font-size: 14px;
+}
+
+.content {
+    margin-top: 30px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.content h3 {
+    color: #e75480;
+    margin-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 15px;
+}
+
+button {
+    background: #e75480;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+    max-width: 100%;
+}
+
+button:hover {
+    background: #c93667;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+#pesan {
+    color: #e75480;
+    margin-top: 20px;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+footer {
+    margin-top: 30px;
+    color: #aaa;
+    font-size: 12px;
+}
+
+/* Tampilan HP */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 15px 10px;
+        align-items: flex-start;
+    }
+
+    .container {
+        padding: 25px 18px;
+        border-radius: 20px;
+    }
+
+    .profile img {
+        width: 110px;
+        height: 110px;
+    }
+
+    .profile h1 {
+        font-size: 24px;
+    }
+
+    .profile h2 {
+        font-size: 19px;
+    }
+
+    .content {
+        font-size: 14px;
+        margin-top: 25px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+/* Tampilan Tablet */
+@media screen and (min-width: 481px) and (max-width: 768px) {
+    .container {
+        max-width: 500px;
+        padding: 30px;
+    }
+}
+
+/* Tampilan Laptop dan Desktop */
+@media screen and (min-width: 769px) {
+    .container {
+        max-width: 450px;
+    }
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
